@@ -66,10 +66,6 @@
           <router-link to="/register" class="auth-link">Create one free</router-link>
         </div>
 
-        <!-- Demo credentials hint -->
-        <div class="demo-hint">
-          <p>🧪 Demo: <code>demo_user</code> / <code>demo123</code></p>
-        </div>
       </div>
     </div>
   </div>
@@ -128,12 +124,4 @@ async function handleLogin() {
 .auth-subheading { color: var(--text-muted); font-size: 0.88rem; margin-top: 4px; }
 .auth-footer { text-align: center; margin-top: 24px; font-size: 0.875rem; color: var(--text-muted); }
 .auth-link { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
-.auth-link:hover { text-decoration: underline; }
-.demo-hint {
-  margin-top: 16px; padding: 10px 16px;
-  background: rgba(108, 99, 255, 0.06); border: 1px solid rgba(108, 99, 255, 0.15);
-  border-radius: var(--radius-md); text-align: center;
-  font-size: 0.82rem; color: var(--text-muted);
-}
-.demo-hint code { color: var(--accent-primary); background: rgba(108,99,255,0.1); padding: 2px 6px; border-radius: 4px; }
 </style>

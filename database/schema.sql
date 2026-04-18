@@ -3,8 +3,8 @@
 -- SE2 Final Laboratory
 -- ============================================
 
-CREATE DATABASE IF NOT EXISTS growth_discipline_db;
-USE growth_discipline_db;
+-- CREATE DATABASE IF NOT EXISTS growth_discipline_db;
+-- USE growth_discipline_db;
 
 -- Users table
 CREATE TABLE IF NOT EXISTS users (
